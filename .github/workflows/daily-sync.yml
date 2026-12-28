@@ -1,0 +1,29 @@
+name: Daily Sync AlphaPitch Open Dataset
+
+on:
+  schedule:
+    - cron: '15 5 * * *'
+    - cron: '15 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest calibrated free-tier CSVs & digest
+        run: |
+          curl -fsSL https://alphapitch.win/data/league_benchmarks.csv -o league_benchmarks.csv
+          curl -fsSL https://alphapitch.win/data/daily_fair_odds.csv -o daily_fair_odds.csv
+      - name: Commit updated dataset
+        run: |
+          git config user.name "alphapitch-bot"
+          git config user.email "bot@alphapitch.win"
+          git add league_benchmarks.csv daily_fair_odds.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): daily sync $(date -u +%Y-%m-%d) calibrated football dataset"
+            git push
+          fi
