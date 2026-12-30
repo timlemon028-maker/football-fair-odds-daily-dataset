@@ -1,15 +1,16 @@
 country,league,matches,avg_goals,over25_pct,btts_pct,late_76_90_pct,avg_corners,home_win_pct,source_url
 France,Coupe de France,169,3.3,64.5,48.5,22.1,8.9,27.2,https://alphapitch.win/en/leagues/france-coupe-de-france-66.html
+Saudi-Arabia,Division 2,155,2.76,52.9,59.4,16.7,,36.8,https://alphapitch.win/en/leagues/saudi-arabia-division-2-309.html
 Turkey,2. Lig,154,3.39,65.6,57.1,24.9,,43.5,https://alphapitch.win/en/leagues/turkey-2-lig-205.html
-Saudi-Arabia,Division 2,153,2.77,52.9,59.5,16.7,,36.6,https://alphapitch.win/en/leagues/saudi-arabia-division-2-309.html
 Ghana,Division One League,143,2.47,44.8,46.2,0.0,,61.5,https://alphapitch.win/en/leagues/ghana-division-one-league-1196.html
-Israel,Liga Alef,134,2.88,53.0,50.7,22.7,,44.8,https://alphapitch.win/en/leagues/israel-liga-alef-496.html
+Israel,Liga Alef,137,2.87,52.6,50.4,22.8,,45.3,https://alphapitch.win/en/leagues/israel-liga-alef-496.html
 Germany,U19 Bundesliga,126,4.34,79.4,64.3,0.0,,46.0,https://alphapitch.win/en/leagues/germany-u19-bundesliga-488.html
 England,National League - North,123,3.02,60.2,58.5,24.7,,37.4,https://alphapitch.win/en/leagues/england-national-league-north-50.html
 England,National League - South,121,3.14,60.3,57.9,20.5,,50.4,https://alphapitch.win/en/leagues/england-national-league-south-51.html
 England,Championship,121,2.82,50.4,57.9,20.8,10.4,44.6,https://alphapitch.win/en/leagues/england-championship-40.html
 Liberia,LFA First Division,118,3.07,61.9,56.8,0.0,,43.2,https://alphapitch.win/en/leagues/liberia-lfa-first-division-760.html
 England,Non League Premier - Southern Central,115,3.32,67.8,66.1,21.8,,39.1,https://alphapitch.win/en/leagues/england-non-league-premier-southern-central-931.html
+Algeria,Ligue 2,115,2.23,38.3,44.3,25.5,,55.7,https://alphapitch.win/en/leagues/algeria-ligue-2-187.html
 Congo-DR,Ligue 1,114,2.09,34.2,44.7,0.0,,33.3,https://alphapitch.win/en/leagues/congo-dr-ligue-1-424.html
 World,UEFA Youth League,114,3.82,76.3,61.4,22.5,,44.7,https://alphapitch.win/en/leagues/world-uefa-youth-league-14.html
 Tunisia,Ligue 2,112,2.09,36.6,44.6,27.6,,47.3,https://alphapitch.win/en/leagues/tunisia-ligue-2-828.html
@@ -17,7 +18,6 @@ England,National League,112,3.24,67.9,67.9,23.9,,47.3,https://alphapitch.win/en/
 England,Non League Premier - Isthmian,109,3.3,57.8,57.8,22.0,,45.0,https://alphapitch.win/en/leagues/england-non-league-premier-isthmian-58.html
 England,Non League Premier - Southern South,108,3.36,68.5,69.4,26.6,,44.4,https://alphapitch.win/en/leagues/england-non-league-premier-southern-south-60.html
 Italy,Serie B,104,2.67,44.2,55.8,23.3,9.6,44.2,https://alphapitch.win/en/leagues/italy-serie-b-136.html
-Algeria,Ligue 2,101,2.18,36.6,43.6,25.5,,56.4,https://alphapitch.win/en/leagues/algeria-ligue-2-187.html
 Netherlands,Derde Divisie,99,3.36,67.7,55.6,0.0,,49.5,https://alphapitch.win/en/leagues/netherlands-derde-divisie-92.html
 England,Non League Premier - Northern,99,3.53,66.7,59.6,23.3,,41.4,https://alphapitch.win/en/leagues/england-non-league-premier-northern-59.html
 Wales,FAW Championship,98,3.44,66.3,64.3,26.6,,42.9,https://alphapitch.win/en/leagues/wales-faw-championship-111.html
@@ -34,12 +34,12 @@ England,League Two,88,2.86,54.5,60.2,27.0,10.0,47.7,https://alphapitch.win/en/le
 World,World Cup - U17,86,3.36,60.5,41.9,19.4,10.7,45.3,https://alphapitch.win/en/leagues/world-cup-u17-587.html
 Rwanda,National Soccer League,86,2.15,37.2,45.3,17.6,,44.2,https://alphapitch.win/en/leagues/rwanda-national-soccer-league-405.html
 Spain,Segunda División,85,2.62,49.4,51.8,19.4,9.7,47.1,https://alphapitch.win/en/leagues/spain-segunda-division-141.html
+Sudan,Sudani Premier League,84,2.26,40.5,44.0,0.0,,36.9,https://alphapitch.win/en/leagues/sudani-premier-league-402.html
 England,Premier League,84,2.82,52.4,53.6,22.5,10.0,45.2,https://alphapitch.win/en/leagues/england-premier-league-39.html
 Scotland,Football League - Lowland League,83,3.47,63.9,53.0,17.7,,50.6,https://alphapitch.win/en/leagues/scotland-football-league-lowland-league-731.html
+Uganda,Premier League,83,2.43,45.8,56.6,19.6,,39.8,https://alphapitch.win/en/leagues/uganda-premier-league-585.html
 Indonesia,Liga 1,83,3.01,59.0,53.0,25.1,4.5,51.8,https://alphapitch.win/en/leagues/indonesia-liga-1-274.html
 World,Friendlies,83,3.07,60.2,45.8,22.2,7.5,49.4,https://alphapitch.win/en/leagues/world-friendlies-10.html
-Uganda,Premier League,82,2.46,46.3,57.3,19.7,,40.2,https://alphapitch.win/en/leagues/uganda-premier-league-585.html
-Sudan,Sudani Premier League,82,2.22,39.0,43.9,0.0,,36.6,https://alphapitch.win/en/leagues/sudani-premier-league-402.html
 Spain,Tercera División RFEF - Group 10,81,2.75,53.1,61.7,19.0,,38.3,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-10-448.html
 Japan,J3 League,81,2.46,40.7,42.0,23.7,,46.9,https://alphapitch.win/en/leagues/japan-j3-league-100.html
 Spain,Tercera División RFEF - Group 13,80,2.74,47.5,48.8,22.3,,47.5,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-13-451.html
@@ -56,14 +56,15 @@ Italy,Serie C - Girone C,76,2.61,46.1,51.3,23.9,,46.1,https://alphapitch.win/en/
 Spain,Segunda División RFEF - Group 3,76,2.66,47.4,53.9,23.1,,40.8,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-3-877.html
 Libya,Premier League,76,2.21,39.5,44.7,0.0,,39.5,https://alphapitch.win/en/leagues/libya-premier-league-584.html
 Spain,Tercera División RFEF - Group 6,76,2.41,44.7,59.2,27.2,,44.7,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-6-444.html
+Saudi-Arabia,Division 1,76,2.92,60.5,55.3,29.8,,43.4,https://alphapitch.win/en/leagues/saudi-arabia-division-1-308.html
 Thailand,Thai League 2,76,2.67,55.3,55.3,21.9,,44.7,https://alphapitch.win/en/leagues/thailand-thai-league-2-297.html
 Italy,Campionato Primavera - 1,75,2.96,53.3,58.7,21.1,,37.3,https://alphapitch.win/en/leagues/italy-campionato-primavera-1-705.html
 Spain,Primera División RFEF - Group 2,75,2.67,46.7,45.3,25.3,,42.7,https://alphapitch.win/en/leagues/spain-primera-division-rfef-group-2-436.html
 Italy,Serie D - Girone I,74,2.78,50.0,51.4,25.6,,50.0,https://alphapitch.win/en/leagues/italy-serie-d-girone-i-434.html
 Spain,Segunda División RFEF - Group 2,73,2.37,43.8,45.2,22.0,,45.2,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-2-876.html
 Spain,Tercera División RFEF - Group 11,73,2.64,45.2,42.5,26.9,,52.1,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-11-449.html
-Saudi-Arabia,Division 1,73,2.9,60.3,56.2,29.3,,43.8,https://alphapitch.win/en/leagues/saudi-arabia-division-1-308.html
 England,FA Trophy,73,2.74,53.4,49.3,30.8,,50.7,https://alphapitch.win/en/leagues/england-fa-trophy-47.html
+Egypt,Second League,72,1.92,29.2,41.7,25.4,,40.3,https://alphapitch.win/en/leagues/egypt-second-league-887.html
 Spain,Segunda División RFEF - Group 5,72,3.14,68.1,65.3,30.8,,48.6,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-5-879.html
 World,UEFA Europa Conference League,72,2.82,50.0,41.7,23.5,9.2,54.2,https://alphapitch.win/en/leagues/world-uefa-europa-conference-league-848.html
 Spain,Tercera División RFEF - Group 14,72,2.51,45.8,44.4,29.4,,33.3,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-14-452.html
@@ -73,7 +74,6 @@ Italy,Serie D - Girone G,72,2.99,50.0,58.3,31.4,,48.6,https://alphapitch.win/en/
 Italy,Serie D - Girone E,72,2.64,47.2,45.8,21.3,,48.6,https://alphapitch.win/en/leagues/italy-serie-d-girone-e-430.html
 Italy,Serie D - Girone D,72,2.57,45.8,54.2,24.2,,37.5,https://alphapitch.win/en/leagues/italy-serie-d-girone-d-429.html
 Italy,Serie D - Girone B,72,2.97,56.9,61.1,24.4,,41.7,https://alphapitch.win/en/leagues/italy-serie-d-girone-b-427.html
-Egypt,Second League,71,1.93,29.6,42.3,25.6,,39.4,https://alphapitch.win/en/leagues/egypt-second-league-887.html
 Ghana,Premier League,71,1.72,29.6,32.4,25.6,,56.3,https://alphapitch.win/en/leagues/ghana-premier-league-570.html
 Turkey,3. Lig - Group 3,71,3.59,64.8,59.2,20.3,,56.3,https://alphapitch.win/en/leagues/turkey-3-lig-group-3-554.html
 Spain,Tercera División RFEF - Group 18,71,2.92,50.7,57.7,21.1,,43.7,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-18-456.html
