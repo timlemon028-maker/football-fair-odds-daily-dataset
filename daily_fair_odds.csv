@@ -1,5 +1,4 @@
 date_et,country,league,home,away,lam_h,lam_a,home_win_pct,draw_pct,away_win_pct,fair_home,fair_draw,fair_away,over25_pct,btts_pct,home_clean_sheet_pct,away_clean_sheet_pct,top_score,model_calibrated,url
-2026-12-30,Australia,A-League,Brisbane Roar,Perth Glory,1.35,0.94,44.7,30.7,24.6,2.24,3.25,4.07,40.3,46.8,39.0,25.9,1 - 1,true,https://alphapitch.win/en/match/brisbane-roar-vs-perth-glory-2026-12-30-1593731.html
 2026-12-30,United-Arab-Emirates,Pro League,Al Wahda FC,Hatta SC,1.92,0.39,73.6,20.7,5.7,1.36,4.83,17.41,40.5,28.4,67.7,14.7,2 - 0,true,https://alphapitch.win/en/match/al-wahda-fc-vs-hatta-sc-2026-12-30-1643052.html
 2026-12-30,United-Arab-Emirates,Pro League,Shabab Al Ahli Dubai,Al-Ittihad Kalba,1.73,0.65,62.4,25.4,12.3,1.6,3.94,8.16,42.6,40.5,52.3,17.6,1 - 0,true,https://alphapitch.win/en/match/shabab-al-ahli-dubai-vs-al-ittihad-kalba-2026-12-30-1643051.html
 2026-12-30,United-Arab-Emirates,Pro League,Al-Jazira,Baniyas SC,1.51,0.77,53.5,28.9,17.6,1.87,3.46,5.69,39.7,43.0,46.5,22.1,1 - 0,true,https://alphapitch.win/en/match/al-jazira-vs-baniyas-sc-2026-12-30-1643053.html
