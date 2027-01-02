@@ -1,10 +1,10 @@
 country,league,matches,avg_goals,over25_pct,btts_pct,late_76_90_pct,avg_corners,home_win_pct,source_url
 France,Coupe de France,169,3.3,64.5,48.5,22.1,8.9,27.2,https://alphapitch.win/en/leagues/france-coupe-de-france-66.html
-Saudi-Arabia,Division 2,155,2.76,52.9,59.4,16.7,,36.8,https://alphapitch.win/en/leagues/saudi-arabia-division-2-309.html
+Saudi-Arabia,Division 2,164,2.78,53.0,59.8,16.7,,37.2,https://alphapitch.win/en/leagues/saudi-arabia-division-2-309.html
 Turkey,2. Lig,154,3.39,65.6,57.1,24.9,,43.5,https://alphapitch.win/en/leagues/turkey-2-lig-205.html
-Ghana,Division One League,143,2.47,44.8,46.2,0.0,,61.5,https://alphapitch.win/en/leagues/ghana-division-one-league-1196.html
-Israel,Liga Alef,138,2.86,52.2,50.0,22.9,,45.7,https://alphapitch.win/en/leagues/israel-liga-alef-496.html
-England,Championship,133,2.87,51.9,56.4,21.4,10.4,43.6,https://alphapitch.win/en/leagues/england-championship-40.html
+Israel,Liga Alef,150,2.87,52.0,49.3,23.1,,46.0,https://alphapitch.win/en/leagues/israel-liga-alef-496.html
+Ghana,Division One League,147,2.47,44.9,46.9,0.0,,59.9,https://alphapitch.win/en/leagues/ghana-division-one-league-1196.html
+England,Championship,144,2.88,52.8,56.9,20.9,10.4,45.1,https://alphapitch.win/en/leagues/england-championship-40.html
 Germany,U19 Bundesliga,126,4.34,79.4,64.3,0.0,,46.0,https://alphapitch.win/en/leagues/germany-u19-bundesliga-488.html
 England,National League - North,124,3.02,60.5,58.9,24.5,,37.9,https://alphapitch.win/en/leagues/england-national-league-north-50.html
 England,National League - South,121,3.14,60.3,57.9,20.5,,50.4,https://alphapitch.win/en/leagues/england-national-league-south-51.html
@@ -13,14 +13,14 @@ Algeria,Ligue 2,117,2.24,38.5,44.4,25.4,,54.7,https://alphapitch.win/en/leagues/
 Congo-DR,Ligue 1,116,2.09,33.6,44.8,0.0,,33.6,https://alphapitch.win/en/leagues/congo-dr-ligue-1-424.html
 England,Non League Premier - Southern Central,115,3.32,67.8,66.1,21.8,,39.1,https://alphapitch.win/en/leagues/england-non-league-premier-southern-central-931.html
 England,National League,115,3.25,67.8,67.0,23.4,,47.0,https://alphapitch.win/en/leagues/england-national-league-43.html
+England,League One,115,2.67,47.0,56.5,23.6,10.4,38.3,https://alphapitch.win/en/leagues/england-league-one-41.html
 World,UEFA Youth League,114,3.82,76.3,61.4,22.5,,44.7,https://alphapitch.win/en/leagues/world-uefa-youth-league-14.html
 Tunisia,Ligue 2,112,2.09,36.6,44.6,27.6,,47.3,https://alphapitch.win/en/leagues/tunisia-ligue-2-828.html
 England,Non League Premier - Isthmian,109,3.3,57.8,57.8,22.0,,45.0,https://alphapitch.win/en/leagues/england-non-league-premier-isthmian-58.html
 England,Non League Premier - Southern South,108,3.36,68.5,69.4,26.6,,44.4,https://alphapitch.win/en/leagues/england-non-league-premier-southern-south-60.html
-England,League One,106,2.7,47.2,56.6,23.2,10.2,40.6,https://alphapitch.win/en/leagues/england-league-one-41.html
+England,League Two,108,2.79,53.7,57.4,26.2,10.1,49.1,https://alphapitch.win/en/leagues/england-league-two-42.html
 Italy,Serie B,104,2.67,44.2,55.8,23.3,9.6,44.2,https://alphapitch.win/en/leagues/italy-serie-b-136.html
 England,Non League Premier - Northern,100,3.54,67.0,60.0,23.0,,42.0,https://alphapitch.win/en/leagues/england-non-league-premier-northern-59.html
-England,League Two,100,2.79,54.0,58.0,26.1,10.1,49.0,https://alphapitch.win/en/leagues/england-league-two-42.html
 Netherlands,Derde Divisie,99,3.36,67.7,55.6,0.0,,49.5,https://alphapitch.win/en/leagues/netherlands-derde-divisie-92.html
 Wales,FAW Championship,98,3.44,66.3,64.3,26.6,,42.9,https://alphapitch.win/en/leagues/wales-faw-championship-111.html
 Belgium,First Amateur Division,97,3.0,59.8,60.8,21.2,,41.2,https://alphapitch.win/en/leagues/belgium-first-amateur-division-487.html
@@ -39,6 +39,7 @@ Scotland,Football League - Lowland League,85,3.47,64.7,54.1,17.7,,49.4,https://a
 Spain,Segunda División,85,2.62,49.4,51.8,19.4,9.7,47.1,https://alphapitch.win/en/leagues/spain-segunda-division-141.html
 World,Friendlies,85,3.02,58.8,45.9,22.5,7.1,48.2,https://alphapitch.win/en/leagues/world-friendlies-10.html
 Uganda,Premier League,84,2.42,45.2,56.0,19.5,,39.3,https://alphapitch.win/en/leagues/uganda-premier-league-585.html
+Libya,Premier League,83,2.2,39.8,44.6,0.0,,41.0,https://alphapitch.win/en/leagues/libya-premier-league-584.html
 Indonesia,Liga 1,83,3.01,59.0,53.0,25.1,4.5,51.8,https://alphapitch.win/en/leagues/indonesia-liga-1-274.html
 Egypt,Second League,81,1.94,30.9,42.0,25.5,,44.4,https://alphapitch.win/en/leagues/egypt-second-league-887.html
 Spain,Tercera División RFEF - Group 10,81,2.75,53.1,61.7,19.0,,38.3,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-10-448.html
@@ -48,7 +49,6 @@ Spain,Tercera División RFEF - Group 13,80,2.74,47.5,48.8,22.3,,47.5,https://alp
 Japan,J2 League,80,2.75,55.0,52.5,26.0,,45.0,https://alphapitch.win/en/leagues/japan-j2-league-99.html
 Italy,Serie C - Girone B,79,2.75,51.9,54.4,25.7,,43.0,https://alphapitch.win/en/leagues/italy-serie-c-girone-b-942.html
 World,Friendlies Clubs,79,3.25,63.3,62.0,27.4,,57.0,https://alphapitch.win/en/leagues/world-friendlies-clubs-667.html
-Libya,Premier League,79,2.22,39.2,45.6,0.0,,39.2,https://alphapitch.win/en/leagues/libya-premier-league-584.html
 Turkey,3. Lig - Group 2,79,3.15,59.5,49.4,20.5,,49.4,https://alphapitch.win/en/leagues/turkey-3-lig-group-2-553.html
 Saudi-Arabia,Division 1,79,2.9,60.8,55.7,29.7,,45.6,https://alphapitch.win/en/leagues/saudi-arabia-division-1-308.html
 World,UEFA U19 Championship - Qualification,78,3.76,61.5,46.2,20.9,,53.8,https://alphapitch.win/en/leagues/world-uefa-u19-championship-qualification-893.html
@@ -68,6 +68,7 @@ Spain,Tercera División RFEF - Group 11,73,2.64,45.2,42.5,26.9,,52.1,https://alp
 England,FA Trophy,73,2.74,53.4,49.3,30.8,,50.7,https://alphapitch.win/en/leagues/england-fa-trophy-47.html
 Spain,Segunda División RFEF - Group 5,72,3.14,68.1,65.3,30.8,,48.6,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-5-879.html
 World,UEFA Europa Conference League,72,2.82,50.0,41.7,23.5,9.2,54.2,https://alphapitch.win/en/leagues/world-uefa-europa-conference-league-848.html
+Iraq,Iraqi League,72,2.12,31.9,52.8,22.3,,26.4,https://alphapitch.win/en/leagues/iraqi-league-542.html
 Spain,Tercera División RFEF - Group 14,72,2.51,45.8,44.4,29.4,,33.3,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-14-452.html
 Spain,Tercera División RFEF - Group 5,72,2.42,41.7,47.2,21.3,,48.6,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-5-443.html
 Italy,Serie D - Girone H,72,2.38,43.1,52.8,29.3,,38.9,https://alphapitch.win/en/leagues/italy-serie-d-girone-h-433.html
@@ -85,7 +86,6 @@ Italy,Serie D - Girone A,71,2.31,40.8,43.7,22.0,,35.2,https://alphapitch.win/en/
 Belgium,Second Amateur Division - ACFF,71,3.11,59.2,60.6,0.0,,47.9,https://alphapitch.win/en/leagues/belgium-second-amateur-division-acff-148.html
 Spain,Segunda División RFEF - Group 4,70,2.86,52.9,54.3,30.3,,48.6,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-4-878.html
 Spain,Segunda División RFEF - Group 1,70,2.43,44.3,51.4,29.8,,47.1,https://alphapitch.win/en/leagues/spain-segunda-division-rfef-group-1-875.html
-Iraq,Iraqi League,70,2.07,30.0,51.4,22.9,,27.1,https://alphapitch.win/en/leagues/iraqi-league-542.html
 Spain,Tercera División RFEF - Group 17,70,2.5,44.3,47.1,30.8,,54.3,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-17-455.html
 Spain,Tercera División RFEF - Group 16,70,2.87,60.0,55.7,20.5,,41.4,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-16-454.html
 Italy,Serie D - Girone C,70,2.74,51.4,58.6,25.0,,34.3,https://alphapitch.win/en/leagues/italy-serie-d-girone-c-428.html
@@ -94,8 +94,8 @@ Spain,La Liga,70,3.14,60.0,54.3,24.9,10.2,38.6,https://alphapitch.win/en/leagues
 Netherlands,Eerste Divisie,70,3.61,71.4,61.4,22.7,11.6,50.0,https://alphapitch.win/en/leagues/netherlands-eerste-divisie-89.html
 Argentina,Reserve League,69,2.7,46.4,46.4,19.0,,34.8,https://alphapitch.win/en/leagues/argentina-reserve-league-906.html
 Spain,Tercera División RFEF - Group 12,69,2.97,60.9,60.9,26.6,,55.1,https://alphapitch.win/en/leagues/spain-tercera-division-rfef-group-12-450.html
+Northern-Ireland,Championship,69,3.28,63.8,58.0,0.0,,30.4,https://alphapitch.win/en/leagues/northern-ireland-championship-407.html
 Morocco,Botola 2,69,2.01,40.6,43.5,0.0,,46.4,https://alphapitch.win/en/leagues/morocco-botola-2-201.html
 Japan,J1 League,69,2.55,49.3,52.2,23.9,10.1,49.3,https://alphapitch.win/en/leagues/japan-j1-league-98.html
 Portugal,Segunda Liga,69,2.74,46.4,63.8,29.2,10.2,30.4,https://alphapitch.win/en/leagues/portugal-segunda-liga-95.html
 Turkey,Türkiye Kupası,68,3.75,67.6,55.9,25.6,,45.6,https://alphapitch.win/en/leagues/turkey-turkiye-kupas-206.html
-Northern-Ireland,Championship,67,3.28,64.2,58.2,0.0,,29.9,https://alphapitch.win/en/leagues/northern-ireland-championship-407.html
